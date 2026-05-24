@@ -1,0 +1,5 @@
+Smith, J. (2023) A Book Title. London: Publisher.
+Jones, K. and Brown, L. (2022) Another Book. New York: Academic Press.
+Smith, J. et al. (2021) 'Article Title', *Journal of Studies*, 45(3), pp. 123-145.
+
+Department for Education (2020) Education Policy Document. Available at: https://www.gov.uk (Accessed: 15 January 2024).

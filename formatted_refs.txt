@@ -1,0 +1,12 @@
+Kim, J., Hong, L. and Yoon, A. (2025) 'University students' self-assessment of data literacy: A validation study', PLOS ONE. doi: 10.1371/journal.pone.0322104
+Elshall, A.S. and Badir, A. (2025) 'Balancing AI-assisted learning and traditional assessment: the FACT assessment in environmental data science education', Frontiers in Education, 10. doi: 10.3389/feduc.2025.1596462
+Wang, Y., Wang, H., Wang, S., Wind, S.A. and Gill, C. (2024) 'A systematic review and meta-analysis of self-determination-theory-based interventions in the education context', Learning and Motivation, 87, 102015. doi: 10.1016/j.lmot.2024.102015
+Syharat, C.M., Hain, A., Zaghi, A.E. and Deans, T. (2023) 'Writing experiences of neurodiverse students in graduate STEM programs', Frontiers in Education, 8. doi: 10.3389/feduc.2023.1295268
+Zhou, X., Fang, L. and Rajaram, K. (2025) 'Exploring the digital divide among students of diverse demographic backgrounds: A survey of UK undergraduates', Journal of Applied Learning and Teaching, 8(1). doi: 10.37074/jalt.2025.8.1.22
+James, T. and Andrews, G. (2024) 'Levelling the playing field through GenAI: Harnessing artificial intelligence to bridge educational gaps for equity and disadvantaged students', Widening Participation and Lifelong Learning, 26(3), pp. 250-260. doi: 10.5456/WPLL.26.3.250
+Matjie, M.A., Nethavhani, A. and Matlakala, M. (2026) 'AI and the digital divide in education', Frontiers in Computer Science, 8. doi: 10.3389/fcomp.2026.1759027
+Marín Díaz, G. (2025) 'Supporting Reflective AI Use in Education: A Fuzzy-Explainable Model for Identifying Cognitive Risk Profiles', Education Sciences, 15(7), 923. doi: 10.3390/educsci15070923
+Kurnia, A., Lowrie, T. and Patahuddin, S.M. (2023) 'The development of high school students' statistical literacy across grade level', Mathematics Education Research Journal, 36. doi: 10.1007/s13394-023-00449-x
+Seung, Y. and Basham, J.D. (2024) 'Cognitive Offloading in the Age of Generative AI: What Does It Mean for Students With Learning Disabilities?', Journal of Learning Disabilities. doi: 10.1177/0731948726143913
+Arnold, L. and Croxford, J. (2025) 'Is it time to stop talking about authentic assessment?', Teaching in Higher Education, 30(3), pp. 735-743. doi: 10.1080/13562517.2024.2369143
+Vlachopoulos, D. and Makri, A. (2024) 'A systematic literature review on authentic assessment in higher education: Best practices for the development of 21st century skills, and policy considerations', Studies in Educational Evaluation, 83, 101425. doi: 10.1016/j.stueduc.2024.101425
