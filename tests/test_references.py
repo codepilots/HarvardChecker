@@ -1,14 +1,9 @@
 import unittest
-import sys
-from pathlib import Path
 
-# Add parent directory to path
-sys.path.insert(0, str(Path(__file__).parent.parent))
-
-from models import Reference, Author, ReferenceType
-from parser import ReferenceParser
-from validator import ReferenceValidator
-from corrector import ReferenceCorrector
+from harvard_checker.models import Reference, Author, ReferenceType
+from harvard_checker.parser import ReferenceParser
+from harvard_checker.validator import ReferenceValidator
+from harvard_checker.corrector import ReferenceCorrector
 
 
 class TestReferenceParser(unittest.TestCase):

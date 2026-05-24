@@ -9,12 +9,11 @@ import json
 from pathlib import Path
 from typing import List, Optional
 
-# Import local modules
-from models import Reference, ReferenceType
-from parser import ReferenceParser
-from validator import ReferenceValidator
-from corrector import ReferenceCorrector
-from verifier import ReferenceVerifier
+from harvard_checker.models import Reference, ReferenceType
+from harvard_checker.parser import ReferenceParser
+from harvard_checker.validator import ReferenceValidator
+from harvard_checker.corrector import ReferenceCorrector
+from harvard_checker.verifier import ReferenceVerifier
 
 
 def process_reference(raw_text: str, verify: bool = False) -> dict:

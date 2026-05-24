@@ -22,9 +22,9 @@ import unicodedata
 from dataclasses import dataclass, field
 from typing import Optional, List, Dict, Any
 
-from models import Reference, Author, ReferenceType
-from parser import ReferenceParser
-from verifier import ReferenceVerifier
+from .models import Reference, Author, ReferenceType
+from .parser import ReferenceParser
+from .verifier import ReferenceVerifier
 
 
 _STOPWORDS = {

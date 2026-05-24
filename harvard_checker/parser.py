@@ -6,7 +6,7 @@ Parses raw reference strings into structured Reference objects.
 import re
 import textwrap
 from typing import Optional, List, Tuple
-from models import Reference, Author, ReferenceType
+from .models import Reference, Author, ReferenceType
 
 
 class ReferenceParser:

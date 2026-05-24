@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
 """Test detailed mismatch detection."""
 
-from models import Reference, ReferenceType, Author
-from verifier import ReferenceVerifier
+from harvard_checker.models import Reference, ReferenceType, Author
+from harvard_checker.verifier import ReferenceVerifier
 
 verifier = ReferenceVerifier()
 

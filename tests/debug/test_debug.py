@@ -13,7 +13,7 @@ print(f"Pattern online first: {p2}")
 print(f"Has DOI-ish: {p3}")
 print(f"Has available at: {'available at' in ref.lower()}")
 
-from parser import ReferenceParser
+from harvard_checker.parser import ReferenceParser
 p = ReferenceParser()
 result = p.parse(ref)
 print(f"Type: {result.ref_type}")

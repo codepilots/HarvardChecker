@@ -112,3 +112,7 @@ harvard-reference-checker/
 ## License
 
 MIT
+
+---
+
+Developed with [Claude Code](https://claude.ai/code) by Anthropic.

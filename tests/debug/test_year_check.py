@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
 """Test to verify the year check flaw."""
 
-from models import Reference, ReferenceType, Author
-from verifier import ReferenceVerifier
+from harvard_checker.models import Reference, ReferenceType, Author
+from harvard_checker.verifier import ReferenceVerifier
 
 # Create a reference with WRONG year
 ref = Reference(raw_text="test")

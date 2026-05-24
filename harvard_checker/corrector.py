@@ -5,7 +5,7 @@ Auto-corrects malformed references to proper Harvard format.
 
 import re
 from typing import Optional
-from models import Reference, ReferenceType, Author
+from .models import Reference, ReferenceType, Author
 
 
 class ReferenceCorrector:

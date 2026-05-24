@@ -43,7 +43,7 @@ if re.search(r"'[^']+'\s*,\s+[A-Z][^.,]+\.\s+Available\s+at:", text):
 else:
     print(f"  Online first pattern matched: False")
 
-from parser import ReferenceParser
+from harvard_checker.parser import ReferenceParser
 p = ReferenceParser()
 result = p.parse(ref)
 print(f"\n  Final detected type: {result.ref_type}")

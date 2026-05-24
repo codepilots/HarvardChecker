@@ -5,7 +5,7 @@ Validates Reference objects against Cite Them Right Harvard rules.
 
 import re
 from typing import List, Tuple
-from models import Reference, ReferenceType, Author
+from .models import Reference, ReferenceType, Author
 
 
 class ReferenceValidator:

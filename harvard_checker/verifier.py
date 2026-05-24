@@ -10,7 +10,7 @@ import urllib.parse
 import json
 import logging
 from typing import Optional, Dict, Any, Tuple, List
-from models import Reference, ReferenceType
+from .models import Reference, ReferenceType
 
 logger = logging.getLogger(__name__)
 
